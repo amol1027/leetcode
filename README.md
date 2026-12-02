@@ -9,6 +9,7 @@ A collection of LeetCode questions solved by me! - Created using [LeetHub v2](ht
 | [0175-combine-two-tables](https://github.com/amol1027/leetcode/tree/master/0175-combine-two-tables) |
 | [0182-duplicate-emails](https://github.com/amol1027/leetcode/tree/master/0182-duplicate-emails) |
 | [0511-game-play-analysis-i](https://github.com/amol1027/leetcode/tree/master/0511-game-play-analysis-i) |
+| [0584-find-customer-referee](https://github.com/amol1027/leetcode/tree/master/0584-find-customer-referee) |
 | [1148-article-views-i](https://github.com/amol1027/leetcode/tree/master/1148-article-views-i) |
 | [1527-patients-with-a-condition](https://github.com/amol1027/leetcode/tree/master/1527-patients-with-a-condition) |
 | [1683-invalid-tweets](https://github.com/amol1027/leetcode/tree/master/1683-invalid-tweets) |
