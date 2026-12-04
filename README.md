@@ -61,6 +61,7 @@ A collection of LeetCode questions solved by me! - Created using [LeetHub v2](ht
 | [3120-count-the-number-of-special-characters-i](https://github.com/amol1027/leetcode/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/amol1027/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3813-vowel-consonant-score](https://github.com/amol1027/leetcode/tree/master/3813-vowel-consonant-score) |
+| [3884-first-matching-character-from-both-ends](https://github.com/amol1027/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3941-password-strength](https://github.com/amol1027/leetcode/tree/master/3941-password-strength) |
 | [4006-count-valid-prefixes](https://github.com/amol1027/leetcode/tree/master/4006-count-valid-prefixes) |
 ## Stack
@@ -225,6 +226,7 @@ A collection of LeetCode questions solved by me! - Created using [LeetHub v2](ht
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/amol1027/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/amol1027/leetcode/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [2396-strictly-palindromic-number](https://github.com/amol1027/leetcode/tree/master/2396-strictly-palindromic-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/amol1027/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
